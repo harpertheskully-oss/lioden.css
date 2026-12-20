@@ -1,0 +1,95 @@
+@import url('https://static0.srcdn.com/wordpress/wp-content/uploads/2023/12/gta-6-vice-city-vista.jpg');
+
+body {
+  background: #12071D url('https://static0.srcdn.com/wordpress/wp-content/uploads/2023/12/gta-6-vice-city-vista.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Montserrat', sans-serif;
+  color: #FFF0E5;
+}
+
+.topbar {
+  background: rgba(18, 7, 29, 0.92) !important;
+  border-bottom: 2px solid #FF3E8A !important;
+  color: #FFF0E5 !important;
+}
+
+.topbar a, a:link, a:visited {
+  color: #2DE2E6 !important;
+}
+
+a:hover {
+  color: #FFB84D !important;
+}
+
+.navbar {
+  background: rgba(31, 14, 46, 0.95) !important;
+  border: 1px solid #FF756B !important;
+}
+
+.navbar li a {
+  color: #2DE2E6 !important;
+  font-family: 'Bebas Neue', sans-serif !important;
+  font-size: 20px !important;
+}
+
+.navbar li a:hover {
+  background: rgba(255, 62, 138, 0.35) !important;
+  color: #FFB84D !important;
+}
+
+.container.main {
+  background: rgba(31, 14, 46, 0.85) !important;
+  border: 1px solid #FF3E8A !important;
+}
+
+.col-md-9 {
+  background: none !important;
+}
+
+.panel, .table, .feature, div.left, .cave-grid, .mound-grid, .breadcrumb {
+  background: rgba(31, 14, 46, 0.88) !important;
+  border: 1px solid #C84B9E !important;
+  color: #FFF0E5 !important;
+}
+
+.top, .bottom, th {
+  background: #6A2C70 !important;
+  color: #FFF0E5 !important;
+  font-family: 'Bebas Neue', sans-serif !important;
+  font-size: 18px !important;
+}
+
+.table .left, .inner-table .left {
+  background: rgba(106, 44, 112, 0.88) !important;
+  color: #FFB84D !important;
+}
+
+.table .right, .inner-table .right, .right_odd, .chat_light, .chat_dark {
+  background: rgba(18, 7, 29, 0.88) !important;
+  color: #FFF0E5 !important;
+}
+
+h1, h2, h3 {
+  font-family: 'Bebas Neue', sans-serif !important;
+  color: #FF756B !important;
+}
+
+.progress {
+  background: #12071D !important;
+}
+
+.progress-bar {
+  background: #FF3E8A !important;
+}
+
+input, select, textarea, .alert {
+  background: #12071D !important;
+  border: 1px solid #C84B9E !important;
+  color: #FFF0E5 !important;
+}
+
+input[type="button"], input[type="submit"], button {
+  background: #FF3E8A !important;
+  border: 1px solid #FFB84D !important;
+  color: #FFF0E5 !important;
+}
